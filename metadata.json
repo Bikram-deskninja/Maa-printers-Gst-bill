@@ -1,0 +1,6 @@
+{
+  "name": "MPP Billing",
+  "description": "Offline GST Billing & Tax Invoice Generator for MAA Printing and Publication",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
